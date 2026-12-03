@@ -11,7 +11,7 @@ local VERSION = 21
 local BUILD = 21
 
 local Config = table.freeze({
-	GENV_KEY = "VeyraRuntime",
+	GENV_KEY = "VeyraPublicRuntime",
 	FOLDER = "Veyra",
 	GUI_ORDER = 100002,
 	NAV_PRIORITY = 3600,
